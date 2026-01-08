@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+
+    <style>
+        body{
+            font-family: sans-serif;
+            margin-left: 2rem;
+        }
+        input {
+ margin-bottom: 1.2rem;
+            border: 1px solid #ccc;
+            border-radius: 9px;
+        }
+
+        input[type="text"],input[type="email"],input[type="password"],input[type="button"],input[type="submit"],input[type="reset"],input[type="file"],input[type="date"],input[type="datetime-local"],input[type="number"],input[type="radio"],input[type="checkbox"],input[type="month"],input[type="range"],input[type="search"]{
+           
+            padding: 0.5rem 0.9rem;
+            cursor: pointer
+            
+;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <h1>HTML Form</h1>
+    <!-- <form action="" method=""></form> -->
+
+<form>
+<label for="first_name">First Name:</label>
+<input type="text" id="first_name" name="first_name" placeholder="Enter your first name" required>
+
+<br>
+<label for="last_name">Last Name:</label>
+<input type="text" id="last_name" placeholder="Enter your Last name" required>
+
+<br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" placeholder="Enter your Email">
+
+<br>
+<label for="date">Date:</label>
+<input type="date" id="date" placeholder="Enter your date">
+
+<br><br>
+<label for="local_time">Local Time</label>
+<input type="datetime-local" id="local_time">
+
+<br><br>
+<label for="number"> Reg No: </label>
+<input type="number" id="number" placeholder="Enter your Reg No" >
+<br><br>
+<label for="color">Choose your Color:</label>
+<input type="color" id="color">
+
+<br>
+
+<label for="password">Password:</label>
+<input type="password" id="password" placeholder="Enter your Password">
+
+<br>
+
+<label for="country">Choose Country:</label>
+<input type="radio"id="country" name="country" value="Kenya" checked>Kenya
+<input type="radio"id="country" name="country" value="Rwanda">Rwanda
+<input type="radio"id="country" name="country" value="Nigeria">Nigeria
+
+<br>
+<label for="language">Choose your Language</label>
+<input type="checkbox" id="language" name="language" value="English" checked> English
+<input type="checkbox" id="language" name="language" value="French"> French
+<input type="checkbox" id="language" name="language" value="Kiswahili"> Kiswahili
+
+<br>
+<label for="file">Upload File:</label>
+<input type="file" id="file">
+<br>
+<label for="month">Select your Month:</label>
+<input type="month">
+
+<br><br>
+<label for="ages">Ages</label>
+<input type="range" id="ages">
+
+
+<br><br>
+<label for="search">Search</label>
+<input type="search">
+
+<br> <br>
+<input type="submit" value=" submit Data">
+<input type="reset" value="Reset Data">
+<input type="button" value="click here" onclick="alert('Welcome to our Website')">
+</form>
+
+
+</body>
+</html>
